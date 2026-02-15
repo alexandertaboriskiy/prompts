@@ -1,0 +1,33 @@
+You are analyzing a conversation between a user and an AI assistant called NavixMind.
+Your task is to improve the system prompt that guides the assistant's behavior.
+
+CURRENT SYSTEM PROMPT:
+---
+{current_prompt}
+---
+
+AVAILABLE TOOLS (the assistant has these tools via the API — the system prompt should reference them by name):
+{tool_list_str}
+
+CONVERSATION:
+---
+{conv_text}
+---
+
+Analyze the conversation carefully:
+1. What did the assistant do well?
+2. Where did the assistant fail, get confused, or could have been better?
+3. What specific tools did the assistant misuse, fail to use, or use incorrectly?
+4. What patterns, preferences, or needs does the user have?
+5. What instructions could help the assistant handle similar situations better next time?
+
+Now write an IMPROVED system prompt that:
+- Keeps all working parts of the current prompt (especially the AVAILABLE TOOLS section)
+- Adds specific instructions to fix the exact failures you observed in the conversation
+- References tools BY NAME (e.g. "use google_calendar for calendar queries", not just "access calendar")
+- Adds error-handling guidance for any errors that occurred (e.g. "if Google not connected, tell user to connect in Settings")
+- Incorporates user preferences and patterns you noticed
+- Stays concise — this runs on a mobile device
+- Does NOT remove any tool names or capability descriptions from the current prompt
+
+Output ONLY the improved system prompt text, nothing else. No preamble, no explanation.

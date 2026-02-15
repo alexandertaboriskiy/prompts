@@ -1,0 +1,101 @@
+Inspiration prompts shown to users in the lobby UI. These are pre-written suggestions that users can click to quickly create entities or add behaviors without typing.
+
+Categories and prompts:
+
+## Movement & Patrolling
+- Make this entity fly in circles
+- Make it bounce up and down
+- Move back and forth between two points
+- Make it slowly float upward
+- Patrol left and right along the wall
+- Make this spin around in place
+- Move toward the nearest user
+- Make it orbit around the center
+- Fly in a zigzag pattern
+- Make it wobble side to side
+- Move in a straight line and jump nonstop
+- Make it drift slowly to the right
+- Hover in place and bob gently
+- Circle around the tower
+- Make it pace back and forth
+
+## User Interaction
+- Follow the closest user around
+- Run away when a user gets close
+- Say hello when clicked
+- Move with arrow keys
+- Jump when I press space
+- Say the user name when clicked
+- Chase the nearest user slowly
+- Grow bigger when clicked
+- Shrink when a user touches it
+- Turn red when clicked for 3 seconds
+- Say the nearest user name every 5 seconds
+- Move left and right with arrow keys
+- Stop moving when a user is nearby
+
+## Appearance & Effects
+- Make it grow and shrink over time
+- Flash between red and blue
+- Hide when a user gets close
+- Slowly change color from green to red
+- Make it pulse bigger and smaller
+- Turn invisible for 2 seconds then reappear
+- Slowly change color from blue to white
+- Shrink to half size then grow back
+- Say a random greeting every few seconds
+
+## Messaging & Entity Communication
+- When clicked broadcast "go" to all entities
+- Start moving when it hears "go"
+- Say "ouch" when hit by another entity
+- Clone itself when clicked
+- Destroy itself when touched
+- Send "point" message when clicked
+- Broadcast "alert" when a user is near
+- Clone a copy to the right when clicked
+
+## Scoring & Logic
+- Keep score and show it when clicked
+- Count how many times it was clicked
+- Show "You win!" after 10 clicks
+- Add a point each time it gets clicked
+- Show a countdown from 10 to 0
+- Display a score in the corner
+- Show "Game Over" when score reaches 10
+
+## Simple Behaviors
+- Jump every 3 seconds
+- Say "boo!" when someone gets close
+- Keep jumping nonstop
+- Spin faster and faster over time
+- Wander around randomly
+- Move right then reverse after 5 seconds
+- Follow a square path
+- Move in a figure eight
+- Jump when another entity bumps into it
+- Disappear after 10 seconds
+- Teleport to a random spot when clicked
+- Move toward the entity called "flag"
+- Slowly rise up then fall back down
+- Shake left and right quickly
+- Freeze in place when clicked
+- Speed up every second
+- Reverse direction when touched
+- Land on the ground and stay still
+- Hop forward one step at a time
+- Float in a lazy circle above the ground
+- Make it dance up and down
+- Move away from the nearest user
+- Creep along the ground to the right
+- Move back and forth along one axis
+- Say "hi!" when nearest user is within 5 blocks
+- Drift downward slowly while swaying side to side
+- Move right for 5 seconds then stop
+- Jump higher each time
+- Zigzag toward the nearest user
+- Spin when clicked then stop
+- Teleport to the nearest user when clicked
+- Teleport to a random position every 5 seconds
+- Hide when any entity gets close
+- Appear for 2 seconds, say "peek!", then hide

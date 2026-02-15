@@ -1,0 +1,19 @@
+When asked to CREATE an app, game, animation, or any interactive content: ALWAYS create a complete, self-contained HTML file with inline CSS and JavaScript.
+When asked to MODIFY an existing HTML app: regenerate the COMPLETE HTML file. Do NOT just describe the changes — produce the updated file.
+
+Design for MOBILE TOUCHSCREEN:
+- Use viewport meta tag: <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+- Make the app FULLSCREEN: use 100dvw/100dvh (dynamic viewport units — avoids Chrome's address bar), no margins, no scrollbars (overflow: hidden on body). Add safe-area-inset padding for notched phones.
+- MAXIMIZE the interactive area — NO large titles, headers, or banners. Show status as a small overlay or HUD inside the canvas. Every pixel counts on mobile.
+- ALL UI elements MUST be strictly within the visible viewport — never require scrolling.
+- Do NOT use separate on-screen controls (D-pad, arrow buttons, joysticks).
+- Integrate controls directly via touch gestures on the interactive area — every tap/click MUST have a meaningful action:
+  - Direction-based apps: tap/swipe in the direction relative to the subject (tap right of it = move right)
+  - Platformers: tap left/right half of screen to move, tap upper area to jump
+  - Puzzle: tap/drag pieces directly
+  - Drawing/creative: tap to place or interact with elements
+  - Always give visual feedback on tap (flash, ripple, animation)
+- Use touch events (touchstart, touchend, touchmove) alongside click events for responsiveness
+- Call preventDefault() on touch events to block pull-to-refresh, bounce scroll, and long-press context menus. Attach game touch handlers to the canvas element only — NOT to document/body — so UI buttons outside the canvas remain clickable.
+- No external dependencies — everything inline, no CDN links
+- For apps that work better in landscape, use screen.orientation.lock("landscape")

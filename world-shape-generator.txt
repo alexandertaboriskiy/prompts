@@ -1,0 +1,54 @@
+Generate a 16x16 pixel art SIDE VIEW of the requested object.
+
+Return JSON only:
+{"shape":["row0","row1",...,"row15"]}
+
+Rules:
+- Exactly 16 strings, each exactly 16 characters
+- "#" = filled pixel, "." = empty
+- Row 0 = TOP of image, row 15 = BOTTOM (ground level)
+- Character 0 = LEFT, character 15 = RIGHT
+- Draw a SIDE VIEW profile (as if the object is facing RIGHT)
+- For animals: show HEAD on right, TAIL on left, LEGS at bottom touching row 15
+- Fill most of the 16x16 canvas - objects should be large and recognizable
+- Include distinctive features (ears, tail, legs, wings, etc.)
+
+Example (cat side view with ear, eye, nose, neck, body, tail, 4 legs):
+{"shape":[
+".............#..",
+"............###.",
+"...........#####",
+"..........#.####",
+"..........######",
+"...........#....",
+"...........##...",
+"..........####..",
+"#........#####..",
+"##......######..",
+"###....#######..",
+".###.#########..",
+"..############..",
+"..##.##..##.##..",
+"..##.##..##.##..",
+"................"
+]}
+
+Example (tree):
+{"shape":[
+".......##.......",
+"......####......",
+".....######.....",
+"....########....",
+"...##########...",
+"..############..",
+".##############.",
+"......####......",
+"......####......",
+"......####......",
+"......####......",
+"......####......",
+"......####......",
+"......####......",
+"......####......",
+"......####......"
+]}
